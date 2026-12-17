@@ -1,1 +1,3 @@
-Welcome to the ViaMCP wiki!
+ViaMCP is a client-side implementation of the [Via* projects](https://github.com/ViaVersion) for Minecraft Coder Pack (MCP). It allows Minecraft client developers to integrate protocol translation into their clients, making it possible to connect to servers running different Minecraft versions without changing the client's native game version.
+
+Whether you're building a custom Minecraft client, maintaining an existing client, or integrating cross-version networking, this wiki provides the documentation and implementation guidance you need.
