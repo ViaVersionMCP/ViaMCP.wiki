@@ -1,6 +1,3 @@
-
-# Setup
-
 This guide explains how to integrate **ViaMCP** into your Minecraft client. It covers dependency configuration, source code integration, ViaMCP initialization, Netty pipeline modification, and protocol selection.
 
 Before proceeding, make sure you have an existing MCP client project and basic knowledge of Java and Minecraft networking.
