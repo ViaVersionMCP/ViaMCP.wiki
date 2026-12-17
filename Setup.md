@@ -2,7 +2,7 @@ This guide explains how to integrate **ViaMCP** into your Minecraft client. It c
 
 Before proceeding, make sure you have an existing MCP client project and basic knowledge of Java and Minecraft networking.
 
-## 1. Add Dependencies
+## Add Dependencies
 
 First, add the required Via\* libraries to your project dependencies using IntelliJ IDEA or Eclipse.
 
@@ -16,7 +16,7 @@ All required JAR files are included in the repository's `libraries/` directory.
 
 Add all three JAR files to your project's classpath and ensure they are available at both compile time and runtime.
 
-## 2. Add ViaMCP Source Code
+## Add ViaMCP Source Code
 
 Next, copy the source files from the version directory corresponding to your Minecraft client.
 
@@ -44,7 +44,7 @@ You can obtain these builds from the [ViaVersion CI Server](https://ci.viaversio
 
 Make sure the ViaVersion, ViaBackwards, and ViaRewind versions are compatible with each other.
 
-## 3. Integrate ViaMCP
+## Integrate ViaMCP
 
 After adding the dependencies and source files, you need to integrate ViaMCP into your client.
 
@@ -82,7 +82,7 @@ If you do not want a version slider, you can omit the `initAsyncSlider()` call.
 
 You need to modify two parts of your client's `NetworkManager.java` to integrate ViaMCP correctly.
 
-#### 1. Hook ViaVersion into the Netty Pipeline
+#### Hook ViaVersion into the Netty Pipeline
 
 Locate the method responsible for creating and connecting the network manager.
 
@@ -167,7 +167,7 @@ If you intend to send custom packets through ViaMCP, you must retain the corresp
 > [!WARNING]
 > Do not store this instance in a static variable. Each connection must have its own `UserConnection`, as the instance is also used during server ping operations.
 
-#### 2. Fix Compression Handling
+#### Fix Compression Handling
 
 Next, locate the `NetworkManager#setCompressionTreshold` method (the method name may vary depending on your mappings).
 
@@ -179,7 +179,7 @@ this.channel.pipeline().fireUserEventTriggered(new CompressionReorderEvent());
 
 This ensures that the compression handlers are correctly reordered in the Netty pipeline when compression is enabled.
 
-## 4. Version Control
+## Version Control
 
 Once ViaMCP has been integrated, you need to provide a way for users to select their desired Minecraft protocol version.
 
